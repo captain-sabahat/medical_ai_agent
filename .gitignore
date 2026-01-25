@@ -6,3 +6,10 @@ venv
 venv/
 .venv/
 
+src/__pycache__/
+src/api/__pycache__/
+src/config/__pycache__/
+src/llm/__pycache__/
+src/models/__pycache__/
+src/observability/__pycache__/
+src/pipeline/__pycache__/ 
