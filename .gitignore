@@ -1,0 +1,8 @@
+.env.example
+docker/
+tests/
+venv
+.venv
+venv/
+.venv/
+
